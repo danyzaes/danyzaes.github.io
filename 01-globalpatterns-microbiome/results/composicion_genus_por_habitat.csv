@@ -1,0 +1,137 @@
+"SampleType","Taxon_plot","Abundancia_media","Abundancia_sd"
+"Feces","Streptococcus",0.07,0.05
+"Feces","Dolichospermum",0,0
+"Feces","Faecalibacterium",12.44,8.2
+"Feces","Veillonella",0.01,0
+"Feces","Bacteroides",28.7,23.63
+"Feces","Haemophilus",0.01,0
+"Feces","Neisseria",0,0
+"Feces","MC18",0,0
+"Feces","Prevotella",0.08,0.13
+"Feces","Prochlorococcus",0,0
+"Feces","Fusobacterium",0,0
+"Feces","CandidatusPortiera",0,0
+"Feces","Corynebacterium",0,0
+"Feces","CandidatusPelagibacter",0,0
+"Feces","CandidatusSolibacter",0,0
+"Feces","Sin clasificar",33.06,17.48
+"Feces","Otros",25.61,7.1
+"Freshwater","Streptococcus",0.05,0.06
+"Freshwater","Dolichospermum",21.64,30.48
+"Freshwater","Faecalibacterium",0.01,0
+"Freshwater","Veillonella",0.03,0.03
+"Freshwater","Bacteroides",0.03,0.02
+"Freshwater","Haemophilus",0.05,0.06
+"Freshwater","Neisseria",0.01,0
+"Freshwater","MC18",0.01,0.01
+"Freshwater","Prevotella",0.02,0.03
+"Freshwater","Prochlorococcus",1.97,2.74
+"Freshwater","Fusobacterium",0.01,0
+"Freshwater","CandidatusPortiera",0,0
+"Freshwater","Corynebacterium",0,0
+"Freshwater","CandidatusPelagibacter",0.39,0.25
+"Freshwater","CandidatusSolibacter",0.01,0
+"Freshwater","Sin clasificar",58.73,27.15
+"Freshwater","Otros",17.05,0.55
+"Freshwater (creek)","Streptococcus",0.02,0.02
+"Freshwater (creek)","Dolichospermum",0.03,0.03
+"Freshwater (creek)","Faecalibacterium",0.03,0.05
+"Freshwater (creek)","Veillonella",0.01,0
+"Freshwater (creek)","Bacteroides",0.05,0.06
+"Freshwater (creek)","Haemophilus",0.02,0.01
+"Freshwater (creek)","Neisseria",0.01,0.01
+"Freshwater (creek)","MC18",0.1,0.08
+"Freshwater (creek)","Prevotella",0.01,0.01
+"Freshwater (creek)","Prochlorococcus",0.24,0.09
+"Freshwater (creek)","Fusobacterium",0,0
+"Freshwater (creek)","CandidatusPortiera",0.04,0.02
+"Freshwater (creek)","Corynebacterium",0,0
+"Freshwater (creek)","CandidatusPelagibacter",0.06,0.03
+"Freshwater (creek)","CandidatusSolibacter",0.08,0.03
+"Freshwater (creek)","Sin clasificar",87.14,2.21
+"Freshwater (creek)","Otros",12.19,2.07
+"Ocean","Streptococcus",0.01,0
+"Ocean","Dolichospermum",0.01,0.01
+"Ocean","Faecalibacterium",0.01,0
+"Ocean","Veillonella",0.01,0.01
+"Ocean","Bacteroides",0.02,0
+"Ocean","Haemophilus",0.02,0.02
+"Ocean","Neisseria",0.02,0.03
+"Ocean","MC18",0,0
+"Ocean","Prevotella",0.01,0.01
+"Ocean","Prochlorococcus",7.4,8.9
+"Ocean","Fusobacterium",0.01,0.01
+"Ocean","CandidatusPortiera",7.04,3.92
+"Ocean","Corynebacterium",0,0
+"Ocean","CandidatusPelagibacter",6.46,6.82
+"Ocean","CandidatusSolibacter",0,0
+"Ocean","Sin clasificar",65.94,12.19
+"Ocean","Otros",13.04,9.29
+"Sediment (estuary)","Streptococcus",0.14,0.13
+"Sediment (estuary)","Dolichospermum",0.18,0.29
+"Sediment (estuary)","Faecalibacterium",0.33,0.56
+"Sediment (estuary)","Veillonella",0.03,0.04
+"Sediment (estuary)","Bacteroides",0.73,0.62
+"Sediment (estuary)","Haemophilus",0.03,0.03
+"Sediment (estuary)","Neisseria",0.03,0.04
+"Sediment (estuary)","MC18",0.04,0.01
+"Sediment (estuary)","Prevotella",0.1,0.1
+"Sediment (estuary)","Prochlorococcus",0.09,0.15
+"Sediment (estuary)","Fusobacterium",0.02,0.03
+"Sediment (estuary)","CandidatusPortiera",0.21,0.34
+"Sediment (estuary)","Corynebacterium",0.01,0.01
+"Sediment (estuary)","CandidatusPelagibacter",0.1,0.15
+"Sediment (estuary)","CandidatusSolibacter",0.12,0.03
+"Sediment (estuary)","Sin clasificar",80.37,6.62
+"Sediment (estuary)","Otros",17.45,5.71
+"Skin","Streptococcus",16.75,14.18
+"Skin","Dolichospermum",0.02,0.02
+"Skin","Faecalibacterium",0.05,0.05
+"Skin","Veillonella",3.23,2.82
+"Skin","Bacteroides",0.07,0.01
+"Skin","Haemophilus",3.13,2.69
+"Skin","Neisseria",1.8,1.7
+"Skin","MC18",0.03,0.04
+"Skin","Prevotella",3.35,2.61
+"Skin","Prochlorococcus",0.01,0.01
+"Skin","Fusobacterium",4.59,4.03
+"Skin","CandidatusPortiera",0.01,0
+"Skin","Corynebacterium",6.96,2.38
+"Skin","CandidatusPelagibacter",0.01,0.01
+"Skin","CandidatusSolibacter",0.02,0.02
+"Skin","Sin clasificar",21.84,16.04
+"Skin","Otros",38.14,7.84
+"Soil","Streptococcus",0.01,0
+"Soil","Dolichospermum",0.02,0.03
+"Soil","Faecalibacterium",0.03,0.02
+"Soil","Veillonella",0,0
+"Soil","Bacteroides",0.21,0.12
+"Soil","Haemophilus",0.01,0
+"Soil","Neisseria",0,0
+"Soil","MC18",9.91,9.82
+"Soil","Prevotella",0.15,0.11
+"Soil","Prochlorococcus",0,0
+"Soil","Fusobacterium",0.07,0.07
+"Soil","CandidatusPortiera",0,0
+"Soil","Corynebacterium",0,0
+"Soil","CandidatusPelagibacter",0,0
+"Soil","CandidatusSolibacter",6.19,7.35
+"Soil","Sin clasificar",58.67,1.54
+"Soil","Otros",24.72,11.33
+"Tongue","Streptococcus",3.82,0.86
+"Tongue","Dolichospermum",4.37,6.14
+"Tongue","Faecalibacterium",0.09,0.06
+"Tongue","Veillonella",15.12,14.04
+"Tongue","Bacteroides",0.15,0.15
+"Tongue","Haemophilus",13.64,8.79
+"Tongue","Neisseria",14.7,17.85
+"Tongue","MC18",0.01,0.01
+"Tongue","Prevotella",9.23,0.7
+"Tongue","Prochlorococcus",0.06,0.04
+"Tongue","Fusobacterium",5.77,1.13
+"Tongue","CandidatusPortiera",0.12,0.06
+"Tongue","Corynebacterium",0.04,0.05
+"Tongue","CandidatusPelagibacter",0.08,0.06
+"Tongue","CandidatusSolibacter",0.01,0.01
+"Tongue","Sin clasificar",11.05,11.03
+"Tongue","Otros",21.74,7.71

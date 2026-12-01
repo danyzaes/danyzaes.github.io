@@ -1,0 +1,97 @@
+"SampleType","Taxon_plot","Abundancia_media","Abundancia_sd"
+"Feces","Proteobacteria",1.58,1.77
+"Feces","Bacteroidetes",35.25,30.08
+"Feces","Firmicutes",54.8,30.59
+"Feces","Cyanobacteria",2.63,5.09
+"Feces","Actinobacteria",3.47,5.03
+"Feces","Verrucomicrobia",0.32,0.26
+"Feces","Acidobacteria",0.01,0
+"Feces","Planctomycetes",0.01,0
+"Feces","Fusobacteria",0,0
+"Feces","Chloroflexi",0,0
+"Feces","Sin clasificar",0,0
+"Feces","Otros",1.93,2.75
+"Freshwater","Proteobacteria",16.71,3.91
+"Freshwater","Bacteroidetes",11.92,3.14
+"Freshwater","Firmicutes",0.12,0.11
+"Freshwater","Cyanobacteria",30.18,31.76
+"Freshwater","Actinobacteria",37.12,22.8
+"Freshwater","Verrucomicrobia",2.14,0.26
+"Freshwater","Acidobacteria",0.03,0.02
+"Freshwater","Planctomycetes",1.56,2.17
+"Freshwater","Fusobacteria",0.01,0
+"Freshwater","Chloroflexi",0.06,0.01
+"Freshwater","Sin clasificar",0,0
+"Freshwater","Otros",0.15,0.09
+"Freshwater (creek)","Proteobacteria",18.61,3.92
+"Freshwater (creek)","Bacteroidetes",5.07,1.12
+"Freshwater (creek)","Firmicutes",0.65,0.33
+"Freshwater (creek)","Cyanobacteria",62.58,6.22
+"Freshwater (creek)","Actinobacteria",1.74,0.55
+"Freshwater (creek)","Verrucomicrobia",3.18,2.2
+"Freshwater (creek)","Acidobacteria",1.31,0.24
+"Freshwater (creek)","Planctomycetes",0.88,0.43
+"Freshwater (creek)","Fusobacteria",0.01,0
+"Freshwater (creek)","Chloroflexi",2.54,0.51
+"Freshwater (creek)","Sin clasificar",0,0
+"Freshwater (creek)","Otros",3.44,1.71
+"Ocean","Proteobacteria",37.99,8.15
+"Ocean","Bacteroidetes",31.18,18.37
+"Ocean","Firmicutes",0.08,0.04
+"Ocean","Cyanobacteria",19.18,11.79
+"Ocean","Actinobacteria",5.12,4.58
+"Ocean","Verrucomicrobia",2.59,2.06
+"Ocean","Acidobacteria",0.02,0.02
+"Ocean","Planctomycetes",0.85,0.65
+"Ocean","Fusobacteria",0.02,0.01
+"Ocean","Chloroflexi",0.03,0.03
+"Ocean","Sin clasificar",0,0
+"Ocean","Otros",2.94,1.3
+"Sediment (estuary)","Proteobacteria",71.04,10.61
+"Sediment (estuary)","Bacteroidetes",7,3.25
+"Sediment (estuary)","Firmicutes",2.52,2.29
+"Sediment (estuary)","Cyanobacteria",3.23,2.57
+"Sediment (estuary)","Actinobacteria",1.03,0.69
+"Sediment (estuary)","Verrucomicrobia",2.08,2.69
+"Sediment (estuary)","Acidobacteria",1.22,0.16
+"Sediment (estuary)","Planctomycetes",3.17,1.38
+"Sediment (estuary)","Fusobacteria",0.03,0.04
+"Sediment (estuary)","Chloroflexi",2.06,0.91
+"Sediment (estuary)","Sin clasificar",0.06,0.04
+"Sediment (estuary)","Otros",6.55,2.48
+"Skin","Proteobacteria",31.98,14.92
+"Skin","Bacteroidetes",9.09,5.32
+"Skin","Firmicutes",30.67,16.7
+"Skin","Cyanobacteria",4.65,2.71
+"Skin","Actinobacteria",16.79,6.21
+"Skin","Verrucomicrobia",0.12,0.12
+"Skin","Acidobacteria",0.22,0.2
+"Skin","Planctomycetes",0.07,0.08
+"Skin","Fusobacteria",5.7,4.69
+"Skin","Chloroflexi",0.06,0.04
+"Skin","Sin clasificar",0,0
+"Skin","Otros",0.65,0.38
+"Soil","Proteobacteria",32.68,1.25
+"Soil","Bacteroidetes",9.9,3.06
+"Soil","Firmicutes",0.62,0.3
+"Soil","Cyanobacteria",0.97,1.22
+"Soil","Actinobacteria",10,6.67
+"Soil","Verrucomicrobia",14.09,9.34
+"Soil","Acidobacteria",20.19,9.57
+"Soil","Planctomycetes",4.98,1.9
+"Soil","Fusobacteria",0.25,0.23
+"Soil","Chloroflexi",1.07,0.67
+"Soil","Sin clasificar",0,0
+"Soil","Otros",5.25,2.19
+"Tongue","Proteobacteria",44.49,32.17
+"Tongue","Bacteroidetes",12.28,3.59
+"Tongue","Firmicutes",21.66,15.37
+"Tongue","Cyanobacteria",6.61,8.87
+"Tongue","Actinobacteria",7.49,1.86
+"Tongue","Verrucomicrobia",0.42,0.55
+"Tongue","Acidobacteria",0.03,0.04
+"Tongue","Planctomycetes",0.05,0.05
+"Tongue","Fusobacteria",6.63,1.47
+"Tongue","Chloroflexi",0.04,0.05
+"Tongue","Sin clasificar",0,0
+"Tongue","Otros",0.3,0.32

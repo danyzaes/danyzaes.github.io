@@ -1,0 +1,9 @@
+"SampleType","n","Observed_med","Shannon_med","Simpson_med","Pielou_med"
+"Soil",3,3555,6.52,0.995,0.81
+"Sediment (estuary)",3,2438,5.43,0.982,0.7
+"Skin",3,1807,4.83,0.952,0.62
+"Ocean",3,990,4.45,0.972,0.63
+"Feces",4,733,3.63,0.923,0.55
+"Freshwater (creek)",3,2221,3.5,0.763,0.45
+"Freshwater",2,843.5,3.36,0.855,0.5
+"Tongue",2,1067.5,3.28,0.899,0.48
