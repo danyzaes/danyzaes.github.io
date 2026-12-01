@@ -5,22 +5,22 @@
 **Área:** Bioinformática / Ecología Microbiana  
 
 ## 🔬 Descripción del Proyecto
-Este caso de estudio implementa un pipeline bioinformático y estadístico reproducible para caracterizar comunidades bacterianas a través de 8 hábitats ambientales y asociados al huésped (`Soil`, `Feces`, `Skin`, `Tongue`, `Freshwater`, `Freshwater (creek)`, `Ocean` y `Sediment (estuary)`) utilizando el dataset de referencia **GlobalPatterns**. Se evaluaron el esfuerzo de secuenciación, la diversidad alfa ($\alpha$) y beta ($\beta$), la ordenación multivariada y la composición taxonómica relativa, incorporando análisis de sensibilidad para comprobar la estabilidad de los resultados frente al método de normalización.
+Este caso de estudio implementa un pipeline bioinformático y estadístico reproducible para caracterizar comunidades bacterianas a través de 8 hábitats ambientales y asociados al huésped (`Soil`, `Feces`, `Skin`, `Tongue`, `Freshwater`, `Freshwater (creek)`, `Ocean` y `Sediment (estuary)`) utilizando el dataset de referencia **GlobalPatterns**. Se evaluaron el esfuerzo de secuenciación, la diversidad alfa (α) y beta (β), la ordenación multivariada y la composición taxonómica relativa, incorporando análisis de sensibilidad para comprobar la estabilidad de los resultados frente al método de normalización.
 
 ## 📈 Resultados Clave
 
 ### 1. Control de Calidad y Normalización Dual
-- Se excluyeron las 3 muestras control (`Mock`) y 443 taxones exclusivos de ellas, conservando **23 muestras ambientales** (`18.773` OTUs).
-- **Rarefacción (`58.688` lecturas/muestra):** Retuvo el 100 % de las muestras (`12.650` OTUs) para estimaciones insesgadas de diversidad alfa, con un control paralelo a `100.000` lecturas.
-- **Filtrado por prevalencia ($\ge 2$ muestras) y escalado relativo (TSS):** Conservó `15.058` OTUs para evitar pérdida de información en diversidad beta y taxonomía.
+- Se excluyeron las 3 muestras control (`Mock`) y 443 taxones exclusivos de ellas, conservando **23 muestras ambientales** (18.773 OTUs).
+- **Rarefacción (58.688 lecturas/muestra):** Retuvo el 100 % de las muestras (12.650 OTUs) para estimaciones insesgadas de diversidad alfa, con un control paralelo a 100.000 lecturas.
+- **Filtrado por prevalencia (≥ 2 muestras) y escalado relativo (TSS):** Conservó 15.058 OTUs para evitar pérdida de información en diversidad beta y taxonomía.
 
 ### 2. Diversidad Alfa y Estabilidad
-- **Diferencias entre hábitats:** La prueba de Kruskal-Wallis confirmó variaciones significativas en la diversidad de Shannon ($\chi^2 = 19.31$, $p = 0.00728$), destacando suelos y sedimentos con la mayor riqueza y equitatividad.
-- **Robustez frente a profundidad:** La correlación de Spearman entre las profundidades de `58.688` y `100.000` lecturas fue de $\rho = 1.000$, demostrando que el ordenamiento de diversidad es invariante al esfuerzo de muestreo.
+- **Diferencias entre hábitats:** La prueba de Kruskal-Wallis confirmó variaciones significativas en la diversidad de Shannon (χ² = 19.31, *p* = 0.00728), destacando suelos y sedimentos con la mayor riqueza y equitatividad.
+- **Robustez frente a profundidad:** La correlación de Spearman entre las profundidades de 58.688 y 100.000 lecturas fue de ρ = 1.000, demostrando que el ordenamiento de diversidad es invariante al esfuerzo de muestreo.
 
 ### 3. Estructura Comunitaria (Diversidad Beta) y Taxonomía
-- **PERMANOVA (`adonis2`):** El tipo de hábitat explica el **69.5 %** de la variación total en la composición bacteriana ($R^2 = 0.695$, $F = 4.89$, $p = 0.001$), acompañado de heterogeneidad en las dispersiones internas (`betadisper`: $F = 3.03$, $p = 0.035$).
-- **Ordenación y Sensibilidad:** El análisis NMDS alcanzó convergencia con un estrés adecuado ($\text{Stress} = 0.1725$), y el test de Mantel confirmó concordancia casi perfecta entre normalización por proporción y rarefacción ($r = 0.999$, $p = 0.001$).
+- **PERMANOVA (`adonis2`):** El tipo de hábitat explica el **69.5 %** de la variación total en la composición bacteriana (R² = 0.695, *F* = 4.89, *p* = 0.001), acompañado de heterogeneidad en las dispersiones internas (`betadisper`: *F* = 3.03, *p* = 0.035).
+- **Ordenación y Sensibilidad:** El análisis NMDS alcanzó convergencia con un estrés adecuado (Stress = 0.1725), y el test de Mantel confirmó concordancia casi perfecta entre normalización por proporción y rarefacción (*r* = 0.999, *p* = 0.001).
 
 ## 📊 Visualizaciones Principales
 
