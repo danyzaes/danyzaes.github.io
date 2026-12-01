@@ -79,6 +79,19 @@ if (!nmds$converged) {
   warning("NMDS no alcanzó convergencia estricta; interpretar junto con PCoA.")
 }
 
+df_nmds <- data.frame(NMDS1 = nmds$points[, 1],
+                      NMDS2 = nmds$points[, 2],
+                      meta)
+p_nmds <- ggplot(df_nmds, aes(x = NMDS1, y = NMDS2, color = SampleType)) +
+  geom_point(size = 3.5, alpha = 0.9) +
+  annotate("text", x = Inf, y = -Inf, hjust = 1.1, vjust = -0.8,
+           label = paste("Stress =", round(nmds$stress, 3)), size = 3.5) +
+  labs(x = "NMDS 1", y = "NMDS 2", color = "Hábitat",
+       title = "Ordenación NMDS — Distancia de Bray-Curtis (abundancia relativa)") +
+  theme_minimal()
+print(p_nmds)
+ggsave("figures/04b_ordenacion_nmds.png", p_nmds, width = 8.5, height = 6, dpi = 300)
+
 # 4. Pruebas estadísticas multivariadas ---------------------------------
 # 4.1 PERMANOVA (diferencias en centroides entre hábitats)
 perm <- adonis2(dist_rel ~ SampleType, data = meta, permutations = 999)
