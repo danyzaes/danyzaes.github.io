@@ -4,10 +4,10 @@
 **Herramientas:** RStudio (`phyloseq`, `vegan`, `dplyr`, `tidyr`, `ggplot2`)  
 **Área:** Bioinformática / Ecología Microbiana  
 
-## 🔬 Descripción del Proyecto
+## Descripción del Proyecto
 Este caso de estudio implementa un pipeline bioinformático y estadístico reproducible para caracterizar comunidades bacterianas a través de 8 hábitats ambientales y asociados al huésped (`Soil`, `Feces`, `Skin`, `Tongue`, `Freshwater`, `Freshwater (creek)`, `Ocean` y `Sediment (estuary)`) utilizando el dataset de referencia **GlobalPatterns**. Se evaluaron el esfuerzo de secuenciación, la diversidad alfa (α) y beta (β), la ordenación multivariada y la composición taxonómica relativa, incorporando análisis de sensibilidad para comprobar la estabilidad de los resultados frente al método de normalización.
 
-## 📈 Resultados Clave
+## Resultados Clave
 
 ### 1. Control de Calidad y Normalización Dual
 - Se excluyeron las 3 muestras control (`Mock`) y 443 taxones exclusivos de ellas, conservando **23 muestras ambientales** (18.773 OTUs).
@@ -22,7 +22,7 @@ Este caso de estudio implementa un pipeline bioinformático y estadístico repro
 - **PERMANOVA (`adonis2`):** El tipo de hábitat explica el **69.5 %** de la variación total en la composición bacteriana (R² = 0.695, *F* = 4.89, *p* = 0.001), acompañado de heterogeneidad en las dispersiones internas (`betadisper`: *F* = 3.03, *p* = 0.035).
 - **Ordenación y Sensibilidad:** El análisis NMDS alcanzó convergencia con un estrés adecuado (Stress = 0.1725), y el test de Mantel confirmó concordancia casi perfecta entre normalización por proporción y rarefacción (*r* = 0.999, *p* = 0.001).
 
-## 📊 Visualizaciones Principales
+## Visualizaciones Principales
 
 ![Diversidad Alfa por Hábitat](figures/03_diversidad_alfa.png)  
 *Figura 1. Comparación de riqueza observada, índice de Shannon y Gini-Simpson a 58.688 lecturas por muestra.*
@@ -33,7 +33,7 @@ Este caso de estudio implementa un pipeline bioinformático y estadístico repro
 ![Composición Taxonómica por Hábitat](figures/05b_composicion_phylum_habitat.png)  
 *Figura 3. Perfil taxonómico relativo promedio por hábitat (Top 10 Phyla).*
 
-## 📁 Archivos del Repositorio
+## Archivos del Repositorio
 - `scripts/01_preprocesamiento.R`: Filtrado de muestras *Mock*, diagnóstico de profundidad, curvas de rarefacción y normalización.
 - `scripts/02_diversidad_alfa.R`: Cálculo de riqueza observada, Shannon, Simpson, Pielou, Kruskal-Wallis y prueba de sensibilidad.
 - `scripts/03_diversidad_beta.R`: Distancias Bray-Curtis, ordenación PCoA/NMDS, PERMANOVA (`adonis2`), `betadisper` y test de Mantel.
