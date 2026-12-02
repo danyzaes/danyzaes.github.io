@@ -1,0 +1,36 @@
+Taxon_Full,LFC,q_val,Taxon
+k__Bacteria;p__Tenericutes;c__Mollicutes;o__Anaeroplasmatales;f__Anaeroplasmataceae;g__Anaeroplasma,-4.10648904579973,7.699944754986072e-41,Anaeroplasma
+k__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Pseudomonas,-2.25676227493009,2.895620476014729e-27,Pseudomonas
+k__Bacteria;p__Proteobacteria;c__Alphaproteobacteria;o__Rickettsiales;f__mitochondria;__,-2.2519061182686477,4.410487268701801e-11,Fam. mitochondria
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Ruminococcaceae;g__Ruminococcus,-2.242692716644172,1.657922165423915e-42,Ruminococcus
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Ruminococcaceae;__,2.019594724828998,1.2824828073193928e-14,Fam. Ruminococcaceae
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__;g__,-2.0180787835569776,1.7757929373787368e-17,o__Clostridiales
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Lachnospiraceae;__,-1.9701926117190125,1.0201753681549471e-09,Fam. Lachnospiraceae
+k__Bacteria;p__Firmicutes;c__Bacilli;o__Turicibacterales;f__Turicibacteraceae;g__Turicibacter,1.9393239025858489,1.0,Turicibacter
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Lachnospiraceae;g__[Ruminococcus],-1.909312821448415,1.0915826452947634e-12,[Ruminococcus]
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Ruminococcaceae;g__Oscillospira,-1.8359259810421733,5.0947982192009055e-11,Oscillospira
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Lachnospiraceae;g__Coprococcus,-1.7098906510154024,0.00011730353451397376,Coprococcus
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Lachnospiraceae;g__Roseburia,1.3889279313332303,0.0160362774269648,Roseburia
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Lachnospiraceae;g__,-1.3449548312525266,0.000908078879631571,Fam. Lachnospiraceae
+k__Bacteria;p__Tenericutes;c__Mollicutes;o__RF39;f__;g__,-1.2219334986646817,0.0044685301244601,o__RF39
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Ruminococcaceae;g__,-1.2069737473148274,1.0,Fam. Ruminococcaceae
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;__;__,-1.1087802556796562,1.3742927018324293e-06,o__Clostridiales
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Clostridiaceae;__,-0.916927516164147,1.0,Fam. Clostridiaceae
+k__Bacteria;p__Actinobacteria;c__Actinobacteria;o__Bifidobacteriales;f__Bifidobacteriaceae;g__Bifidobacterium,0.8984471756341188,1.0,Bifidobacterium
+k__Bacteria;p__Actinobacteria;c__Coriobacteriia;o__Coriobacteriales;f__Coriobacteriaceae;g__Adlercreutzia,-0.8768089145859777,0.0057291101700746,Adlercreutzia
+k__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacteriales;f__Enterobacteriaceae;__,-0.7775965886229291,1.0,Fam. Enterobacteriaceae
+k__Bacteria;p__Bacteroidetes;c__Bacteroidia;o__Bacteroidales;f__Rikenellaceae;g__,-0.7278902419829576,0.0397990789288076,Fam. Rikenellaceae
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Lachnospiraceae;g__Dorea,0.6035433850751621,1.0,Dorea
+k__Bacteria;p__TM7;c__TM7-3;o__CW040;f__F16;g__,-0.5086486100716628,1.0,Fam. F16
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Dehalobacteriaceae;g__Dehalobacterium,0.5025632996297174,1.0,Dehalobacterium
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Christensenellaceae;g__,-0.377765655908103,1.0,Fam. Christensenellaceae
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__[Mogibacteriaceae];g__,-0.2753324652019695,1.0,Fam. [Mogibacteriaceae]
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Peptococcaceae;g__rc4-4,0.2321505237519142,1.0,rc4-4
+k__Bacteria;p__Proteobacteria;c__Betaproteobacteria;o__Neisseriales;f__Neisseriaceae;g__Neisseria,-0.1366613711014584,1.0,Neisseria
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium,-0.0896610081768848,1.0,Clostridium
+k__Bacteria;p__Firmicutes;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactobacillus,0.0831104949423988,1.0,Lactobacillus
+k__Bacteria;p__Actinobacteria;c__Coriobacteriia;o__Coriobacteriales;f__Coriobacteriaceae;__,-0.0491144973660684,1.0,Fam. Coriobacteriaceae
+k__Bacteria;p__Firmicutes;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Candidatus Arthromitus,-0.0491144973660683,1.0,Candidatus Arthromitus
+k__Bacteria;p__Firmicutes;c__Erysipelotrichi;o__Erysipelotrichales;f__Erysipelotrichaceae;g__Coprobacillus,-0.0268001422346472,1.0,Coprobacillus
+k__Bacteria;p__Bacteroidetes;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,0.024959781182751,1.0,Bacteroides
+k__Bacteria;p__Bacteroidetes;c__Bacteroidia;o__Bacteroidales;f__S24-7;g__,-0.00029442350474689905,1.0,Fam. S24-7

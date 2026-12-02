@@ -1,0 +1,13 @@
+sample-id,input,filtered,percentage of input passed filter,denoised,merged,percentage of input merged,non-chimeric,percentage of input non-chimeric,subject,timepoint_day,clinical_phase,antibiotic_exposure
+F3D0,7793,7113,91.27,6982,6537,83.88,6525,83.73,Subject_F3,0,Early_Dysbiosis,Post_Perturbation
+F3D1,5869,5299,90.29,5228,5024,85.6,5013,85.41,Subject_F3,1,Early_Dysbiosis,Post_Perturbation
+F3D141,5958,5463,91.69,5340,4967,83.37,4843,81.29,Subject_F3,141,Late_Recovery,Stabilized
+F3D142,3183,2914,91.55,2800,2595,81.53,2521,79.2,Subject_F3,142,Late_Recovery,Stabilized
+F3D143,3178,2941,92.54,2821,2548,80.18,2517,79.2,Subject_F3,143,Late_Recovery,Stabilized
+F3D144,4827,4312,89.33,4146,3642,75.45,3503,72.57,Subject_F3,144,Late_Recovery,Stabilized
+F3D145,7377,6741,91.38,6597,6080,82.42,5821,78.91,Subject_F3,145,Late_Recovery,Stabilized
+F3D146,5021,4560,90.82,4448,3937,78.41,3848,76.64,Subject_F3,146,Late_Recovery,Stabilized
+F3D147,17070,15637,91.61,15450,14105,82.63,12872,75.41,Subject_F3,147,Late_Recovery,Stabilized
+F3D148,12405,11413,92.0,11258,10461,84.33,9872,79.58,Subject_F3,148,Late_Recovery,Stabilized
+F3D149,13083,12017,91.85,11859,11162,85.32,10660,81.48,Subject_F3,149,Late_Recovery,Stabilized
+F3D150,5509,5032,91.34,4884,4349,78.94,4241,76.98,Subject_F3,150,Late_Recovery,Stabilized
