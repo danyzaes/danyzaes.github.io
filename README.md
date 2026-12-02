@@ -2,14 +2,14 @@
 
 Me especializo en el procesamiento de datos biológicos, bioinformática de microbiomas, modelado estadístico multivariado y visualización científica de datos utilizando RStudio y Python. Mi enfoque combina el rigor científico de laboratorio y campo con herramientas avanzadas de ciencia de datos para transformar conjuntos de datos complejos en decisiones informadas.
 
-## 🛠️ Stack Tecnológico & Herramientas
+## Stack Tecnológico & Herramientas
 - **Lenguajes de Programación:** R, Python.
 - **Bioinformática & Ecología Microbiana:** `phyloseq`, `vegan`, `QIIME 2`, `scikit-bio`, análisis de amplicones 16S rRNA y datos composicionales (CLR/Aitchison).
 - **Análisis Estadístico & ML:** `tidyverse`, `ggplot2`, `factoextra`, `car`, `rstatix`, `pandas`, `scipy`, `scikit-learn`.
 - **Desarrollo & Despliegue:** Streamlit, RStudio, Jupyter Notebooks, VS Code, Git / GitHub Pages.
 - **Áreas de Dominio:** Bioinformática y ecología microbiana, biotecnología agrícola y ambiental, calidad de agua y biofiltros (RAS), cinética de fermentación/compostaje, y biotecnología aplicada a la salud.
 
-## 🔬 Casos de Estudio y Proyectos
+## Casos de Estudio y Proyectos
 
 ### 1. Diversidad y Estructura Microbiana en Múltiples Hábitats — 16S rRNA (GlobalPatterns)
 - **Descripción:** Pipeline reproducible de ecología microbiana para evaluar profundidad de secuenciación, diversidad α y β, ordenación multivariada (PCoA/NMDS) y composición taxonómica a través de 8 hábitats ambientales y asociados al huésped.
@@ -38,7 +38,7 @@ Me especializo en el procesamiento de datos biológicos, bioinformática de micr
 - **Stack:** RStudio (`tidyverse`, `ggplot2`, `rstatix`), GitHub Pages.
 - **Resultados:** Rescate del crecimiento vegetal y sostenimiento de síntesis de IAA (>6 ppm) bajo condiciones de salinidad severa (100 mM NaCl).
 
-## 📬 Contacto & Colaboraciones
+## Contacto & Colaboraciones
 Estoy abierta a colaboraciones académicas, proyectos de consultoría en datos biológicos e investigación aplicada.
 - **Ubicación:** Escazú, San José, Costa Rica. Posibilidad de movilización a nivel internacional.
 - **LinkedIn:** [linkedin.com/in/ledy-daniela-zamora-esquivel](https://www.linkedin.com/in/ledy-daniela-zamora-esquivel)
