@@ -45,3 +45,13 @@ Este trabajo procesa lecturas crudas de secuenciación pareada de amplicones **1
 ![Biomarcadores ANCOM-BC](figures/04_biomarcadores_ancombc.png)
 
 *Figura 4. Tamaño de efecto (`Log-Fold Change`, LFC) estimado con ANCOM-BC a nivel de género (`Level 6`), tomando `Early_Dysbiosis` como categoría de referencia frente a
+
+## Archivos del Repositorio
+
+- `notebooks/03_qiime2_microbioma_longitudinal.ipynb`: Notebook reproducible con la instalación automatizada de QIIME 2 mediante `micromamba` y el flujo completo desde lecturas `FASTQ` pareadas hasta el análisis diferencial.
+- `data/manifest.tsv` y `data/sample-metadata.tsv`: Archivo manifiesto de rutas de secuenciación (`PairedEndFastqManifestPhred33V2`) y metadatos longitudinales de las 12 muestras analizadas.
+- `results/dada2_retencion_resumen.csv`: Tabla detallada de conteo y porcentaje de retención de secuencias por muestra en cada etapa de filtrado de DADA2.
+- `results/trayectoria_longitudinal_diversidad.csv`: Métricas integradas por punto temporal (`Faith's PD`, `Shannon` y distancia `Unweighted UniFrac` respecto al día 0).
+- `results/ancombc_biomarcadores.csv`: Resultados estadísticos completos de abundancia diferencial (`Log-Fold Change` y valores q ajustados por FDR) a nivel de género.
+- `visualizations/`: Artefactos interactivos nativos de QIIME 2 (`.qzv`: `01_demux_calidad.qzv`, `02_taxa_barplots.qzv`, `03_permanova_unifrac.qzv`, `04_longitudinal_volatility.qzv`, `05_ancombc_biomarcadores.qzv`) compatibles con QIIME 2 View.
+- `figures/`: Gráficos de alta resolución (`300 DPI`) generados en Python a partir de los artefactos exportados.
