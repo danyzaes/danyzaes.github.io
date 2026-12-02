@@ -1,0 +1,14 @@
+sample-id	subject	timepoint_day	clinical_phase	antibiotic_exposure
+#q2:types	categorical	numeric	categorical	categorical
+F3D0	Subject_F3	0	Early_Dysbiosis	Post_Perturbation
+F3D1	Subject_F3	1	Early_Dysbiosis	Post_Perturbation
+F3D141	Subject_F3	141	Late_Recovery	Stabilized
+F3D142	Subject_F3	142	Late_Recovery	Stabilized
+F3D143	Subject_F3	143	Late_Recovery	Stabilized
+F3D144	Subject_F3	144	Late_Recovery	Stabilized
+F3D145	Subject_F3	145	Late_Recovery	Stabilized
+F3D146	Subject_F3	146	Late_Recovery	Stabilized
+F3D147	Subject_F3	147	Late_Recovery	Stabilized
+F3D148	Subject_F3	148	Late_Recovery	Stabilized
+F3D149	Subject_F3	149	Late_Recovery	Stabilized
+F3D150	Subject_F3	150	Late_Recovery	Stabilized
