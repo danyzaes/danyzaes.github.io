@@ -4,10 +4,10 @@
 **Herramientas:** Python (`scikit-bio`, `scikit-learn`, `scipy`, `pandas`, `numpy`, `matplotlib`)  
 **Área:** Bioinformática / Ecología Microbiana y Ciencia de Datos  
 
-## 🔬 Descripción del Proyecto
+## Descripción del Proyecto
 Este caso de estudio evalúa la estructura composicional y la capacidad predictiva de los perfiles de microbiota intestinal humana provenientes del conjunto de datos **HITChip Atlas**, comparando cohortes basales de **Europa Central (`CE`, n = 120)** y **Europa del Norte (`NE`, n = 90)**. Se aplicó transformación **Centered Log-Ratio (CLR)** y distancia de **Aitchison** para eliminar el sesgo de cierre composicional, integrando agrupamiento jerárquico de Ward, ordenación multivariada (PCA), pruebas no paramétricas con corrección Benjamini-Hochberg (FDR) y clasificación supervisada mediante **Random Forest**.
 
-## 📈 Resultados Clave
+## Resultados Clave
 
 ### 1. Estructura Comunitaria y Ordenación Multivariada (PCA sobre CLR)
 - **Núcleo Dominante:** El análisis de abundancia relativa y clustering jerárquico identifica un núcleo central conformado por *Clostridium cluster IV* (~38.7 %), *Clostridium cluster XIVa* y *Bacteroidetes*, con segregación parcial asociada al origen geográfico.
@@ -33,7 +33,7 @@ Este caso de estudio evalúa la estructura composicional y la capacidad predicti
 ![Curva ROC e Importancia de Taxones](figures/04_random_forest_roc_importancia.png)  
 *Figura 4. Evaluación del modelo predictivo Random Forest mediante validación cruzada estratificada de 5 pliegues. Izquierda: curvas ROC individuales por pliegue, curva ROC media e intervalo de ± 1 desviación estándar (AUC = 0.764 ± 0.058; AUC global OOF = 0.769). Derecha: los 12 taxones más discriminativos ordenados por disminución media de impureza Gini (± 1 DE).*
 
-## 📁 Archivos del Repositorio
+## Archivos del Repositorio
 - `notebooks/02_analisis_exploratorio_microbioma.ipynb`: Notebook reproducible con el flujo completo en Python (normalización CLR, clustering, PCA, pruebas FDR y Random Forest).
 - `data/microbiota_abundancia_relativa.csv`: Matriz limpia de abundancia relativa (%) tras filtrado de prevalencia (≥ 15 %).
 - `data/microbiota_clr.csv`: Matriz transformada en espacio composicional Centered Log-Ratio (CLR).
